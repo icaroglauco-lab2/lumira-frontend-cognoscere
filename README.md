@@ -2,7 +2,7 @@
 
 Projeto frontend TypeScript baseado no esqueleto Cognoscere. A apresentação mantém o laboratório interativo: quatro telas de página, partes selecionáveis, fixtures editáveis e controles de estado. Cada tela e parte tem uma explicação preparada para apresentação; seleções têm links diretos e funcionam com voltar/avançar do navegador.
 
-**Apresentação pública:** [glaucodeveloper.github.io/lumira-frontend-cognoscere](https://glaucodeveloper.github.io/lumira-frontend-cognoscere/). O guia com a descrição de cada parte está em [`docs/APRESENTACAO_PUBLICA.md`](docs/APRESENTACAO_PUBLICA.md).
+**Apresentação pública:** [icaroglauco-lab2.github.io/lumira-frontend-cognoscere](https://icaroglauco-lab2.github.io/lumira-frontend-cognoscere/). O guia com a descrição de cada parte está em [`docs/APRESENTACAO_PUBLICA.md`](docs/APRESENTACAO_PUBLICA.md).
 
 ## Executar o frontend
 
